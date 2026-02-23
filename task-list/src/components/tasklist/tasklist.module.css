@@ -1,0 +1,29 @@
+.list_container{
+    background-color:  rgb(250, 158, 173);
+    box-shadow: 4px 4px 4px #ccc;
+    padding: 20px;
+    max-width:400px;
+    margin: 40px auto;
+    border-radius: 12px;
+}
+
+.list_title{
+    text-align: center;
+    color: purple;
+    margin-bottom: 10px;
+}
+
+.list_total{
+    color: gray;
+    margin-bottom: 20px;
+}
+
+.task_list{
+    padding-left: 20px;
+    list-style-type: none;
+}
+
+.list_item{
+    border-bottom: 1px solid gray;
+    padding: 8px 8px 4px;
+}

@@ -1,0 +1,8 @@
+.counterContainer {
+    background-color: rgb(250, 158, 173);
+    box-shadow: 4px 4px 4px #ccc;
+    padding: 20px;
+    max-width:400px;
+    margin: 40px auto;
+    border-radius: 12px;
+}
